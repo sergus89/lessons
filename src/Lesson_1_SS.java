@@ -5,7 +5,7 @@ public class Lesson_1_SS {
         printThreeWords();
         summaChisel();
         colors();
-        Numbers();
+        numbers();
         System.out.println(summaTwoChisel(8, 10));
         numberStatus(-3);
         System.out.println(negativeChislo(-777));
